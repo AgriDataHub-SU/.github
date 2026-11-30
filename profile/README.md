@@ -58,5 +58,6 @@ Cite each repository through its `CITATION.cff` file. To get a permanent DOI for
 
 ## Contact
 
-Agri-Data Hub, Faculty of AgriSciences, Stellenbosch University
+Agri-Data Hub, Stellenbosch University
+
 Coordinator: Dr Marike Visser · [marikev@sun.ac.za](mailto:marikev@sun.ac.za)
