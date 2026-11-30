@@ -28,8 +28,6 @@ A shared naming pattern lets anyone tell **who** a repository belongs to, **what
 
 ## Unit codes
 
-> ⚠️ **Draft:** confirm these against the Faculty's current list of departments before you publish this guide. Agree codes for institutes, centres and new units with the Hub when you need them.
-
 | Code | Department or group |
 |---|---|
 | `agecon` | Agricultural Economics |
