@@ -61,7 +61,7 @@ For work across departments, use `multi-` and list the departments involved as t
 
 ## Examples
 
-| ✅ Use | ❌ Instead of |
+| Use | Instead of |
 |---|---|
 | `viti-canopy-ndvi-pipeline` | `Drone_NDVI_Final_v3` |
 | `anisci-dairy-milkyield-analysis` | `thesis-code` |
